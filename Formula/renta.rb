@@ -5,13 +5,13 @@
 class Renta < Formula
   desc "Manage Renta ETL sources, destinations, pipelines and runs from the terminal"
   homepage "https://renta.im"
-  version "0.15.0"
+  version "0.16.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/renta-im/homebrew-tap/releases/download/v0.15.0/renta_0.15.0_darwin_amd64.tar.gz"
-      sha256 "35bc9a46fd4d27fad8b688b9c5441eeb00a8a6a2cf22b9fa188671d0b0983f71"
+      url "https://github.com/renta-im/homebrew-tap/releases/download/v0.16.0/renta_0.16.0_darwin_amd64.tar.gz"
+      sha256 "5b12322224e971b25f1717dcf148cb53eca39dfce6f5b4df6507b9c11b625efb"
 
       define_method(:install) do
         bin.install "renta"
@@ -21,8 +21,8 @@ class Renta < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/renta-im/homebrew-tap/releases/download/v0.15.0/renta_0.15.0_darwin_arm64.tar.gz"
-      sha256 "714ddaf779e1390e46c56134906cfe2f66463a30d485188effa6874ae20d09e9"
+      url "https://github.com/renta-im/homebrew-tap/releases/download/v0.16.0/renta_0.16.0_darwin_arm64.tar.gz"
+      sha256 "2ff738429194530778ec47064e9a0c5d531dec28c7485dddd37de8cb5b517abe"
 
       define_method(:install) do
         bin.install "renta"
@@ -35,8 +35,8 @@ class Renta < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/renta-im/homebrew-tap/releases/download/v0.15.0/renta_0.15.0_linux_amd64.tar.gz"
-      sha256 "7d96e2c6c6941cc07f57e121ec3338308622ebcc43e96bb473d1cad95cbbd3ed"
+      url "https://github.com/renta-im/homebrew-tap/releases/download/v0.16.0/renta_0.16.0_linux_amd64.tar.gz"
+      sha256 "bf70753c7378a1b4f3d0144f3e8ffaab2c4cdf33dd77b319a8f12deb9da9f079"
       define_method(:install) do
         bin.install "renta"
         generate_completions_from_executable(bin/"renta", "completion")
@@ -45,8 +45,8 @@ class Renta < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/renta-im/homebrew-tap/releases/download/v0.15.0/renta_0.15.0_linux_arm64.tar.gz"
-      sha256 "3c902d0c4954b303d71beb6ffafd32c708853958f01f6d40e6b20ddd4328d0e3"
+      url "https://github.com/renta-im/homebrew-tap/releases/download/v0.16.0/renta_0.16.0_linux_arm64.tar.gz"
+      sha256 "baefbbf1a60f6a7cdfed7ffdff8bf42770a40de9627c28da3c55da03bb504c34"
       define_method(:install) do
         bin.install "renta"
         generate_completions_from_executable(bin/"renta", "completion")
